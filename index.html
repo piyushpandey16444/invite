@@ -3,23 +3,21 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>Kavya &amp; Rohan — Kumaoni Wedding Invitation</title>
-  <!-- Modern Editorial & Devanagari Typography via jsDelivr Fontsource -->
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/cormorant-garamond@5.0.18/600.css" />
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/cormorant-garamond@5.0.18/700.css" />
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/cormorant-garamond@5.0.18/600-italic.css" />
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/plus-jakarta-sans@5.0.14/400.css" />
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/plus-jakarta-sans@5.0.14/500.css" />
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/plus-jakarta-sans@5.0.14/600.css" />
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/plus-jakarta-sans@5.0.14/700.css" />
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/rozha-one@5.0.8/400.css" />
+  <title>Dikshita &amp; Piyush — Kumaoni Wedding Invitation</title>
+  <!-- Clear, High-Legibility Fonts via jsDelivr Fontsource -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/merriweather@5.0.18/700.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/poppins@5.0.14/400.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/poppins@5.0.14/500.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/poppins@5.0.14/600.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/poppins@5.0.14/700.css" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/noto-sans-devanagari@5.0.21/400.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/noto-sans-devanagari@5.0.21/500.css" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/noto-sans-devanagari@5.0.21/600.css" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/noto-sans-devanagari@5.0.21/700.css" />
 
   <style>
     /* =========================================================
-       1. MODERN CSS PROPERTIES & KUMAONI LUXURY TOKENS
+       1. MODERN CSS PROPERTIES & ROYAL CRIMSON KUMAONI TOKENS
        ========================================================= */
     @property --gold-angle {
       syntax: "<angle>";
@@ -52,13 +50,13 @@
       --radius-md: 14px;
       --radius-pill: 9999px;
       --ease-spring: cubic-bezier(0.22, 1, 0.36, 1);
-      --font-display: 'Cormorant Garamond', Georgia, serif;
-      --font-devanagari: 'Rozha One', 'Noto Sans Devanagari', Georgia, serif;
-      --font-sans: 'Plus Jakarta Sans', 'Noto Sans Devanagari', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-display: 'Merriweather', Georgia, serif;
+      --font-devanagari: 'Noto Sans Devanagari', 'Poppins', sans-serif;
+      --font-sans: 'Poppins', 'Noto Sans Devanagari', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
     }
 
     html[lang="hi"] {
-      --font-display: 'Rozha One', 'Noto Sans Devanagari', Georgia, serif;
+      --font-display: 'Noto Sans Devanagari', 'Poppins', sans-serif;
     }
 
     *, *::before, *::after {
@@ -236,7 +234,7 @@
       margin-top: 14px;
     }
 
-    /* Ambient Floating Marigold Petals Layer (Always On, Contained Inside Viewport) */
+    /* Ambient Floating Marigold Petals Layer */
     .petals-layer {
       position: fixed;
       inset: 0;
@@ -491,8 +489,9 @@
 
     .mantra {
       font-family: var(--font-devanagari);
-      font-size: 1.2rem;
-      letter-spacing: 0.04em;
+      font-weight: 700;
+      font-size: 1.22rem;
+      letter-spacing: 0;
       color: #fde68a;
       text-shadow: 0 2px 10px rgba(0, 0, 0, 0.25);
     }
@@ -508,7 +507,7 @@
 
     .hero-media {
       padding: 14px 14px 0;
-      background: linear-gradient(180deg, rgba(139, 30, 30, 0.08) 0%, transparent 100%);
+      background: linear-gradient(180deg, rgba(200, 30, 43, 0.08) 0%, transparent 100%);
       perspective: 900px;
     }
 
@@ -518,7 +517,7 @@
       border-radius: 16px;
       overflow: hidden;
       border: 2px solid rgba(212, 148, 42, 0.55);
-      box-shadow: 0 12px 28px rgba(90, 16, 20, 0.16);
+      box-shadow: 0 12px 28px rgba(143, 17, 32, 0.16);
       transition: transform 0.35s var(--ease-spring), box-shadow 0.35s ease;
       transform-style: preserve-3d;
     }
@@ -573,7 +572,7 @@
       grid-template-columns: 1fr;
       gap: 10px;
       margin: 16px auto 20px;
-      max-width: 600px;
+      max-width: 640px;
       font-size: 0.85rem;
       color: var(--text-secondary);
     }
@@ -582,7 +581,8 @@
       background: var(--surface-warm);
       border: 1px solid var(--border);
       border-radius: 12px;
-      padding: 10px 14px;
+      padding: 11px 14px;
+      line-height: 1.5;
     }
 
     .parent-pill strong {
@@ -621,7 +621,7 @@
       border-radius: 14px;
       padding: 12px 4px;
       border: 1px solid rgba(244, 193, 82, 0.4);
-      box-shadow: 0 8px 18px rgba(90, 16, 20, 0.16);
+      box-shadow: 0 8px 18px rgba(143, 17, 32, 0.18);
       position: relative;
       overflow: hidden;
     }
@@ -704,7 +704,7 @@
       background: linear-gradient(135deg, var(--geru), var(--geru-deep));
       color: #fef3c7;
       border: 1.5px solid rgba(244, 193, 82, 0.55);
-      box-shadow: 0 8px 22px rgba(139, 30, 30, 0.24);
+      box-shadow: 0 8px 22px rgba(200, 30, 43, 0.24);
     }
 
     .btn-whatsapp {
@@ -787,16 +787,8 @@
       line-height: 1.18;
     }
 
-    .section-desc {
-      font-size: 0.88rem;
-      color: var(--text-secondary);
-      margin-top: 6px;
-      max-width: 52ch;
-      margin-inline: auto;
-    }
-
     /* =========================================================
-       7. CEREMONY TIMELINE WITH TAPPABLE RITUAL EXPLAINERS
+       7. CLEAN DAY-WISE PROGRAMS & CEREMONIES
        ========================================================= */
     .filter-shell {
       display: flex;
@@ -833,7 +825,7 @@
     .filter-btn.active {
       background: linear-gradient(135deg, var(--geru), var(--geru-deep));
       color: #fef3c7;
-      box-shadow: 0 4px 12px rgba(139, 30, 30, 0.25);
+      box-shadow: 0 4px 12px rgba(200, 30, 43, 0.25);
     }
 
     .events-grid {
@@ -846,10 +838,10 @@
       background: var(--surface-solid);
       border: 1px solid var(--border);
       border-radius: var(--radius-lg);
-      padding: 16px;
+      padding: 18px 18px 16px;
       display: flex;
       flex-direction: column;
-      gap: 10px;
+      gap: 12px;
       position: relative;
       overflow: hidden;
       transition: transform 0.3s var(--ease-spring), box-shadow 0.3s ease, border-color 0.3s ease;
@@ -869,7 +861,7 @@
     .event-card:hover {
       transform: translateY(-3px);
       border-color: rgba(212, 148, 42, 0.65);
-      box-shadow: 0 12px 26px rgba(90, 16, 20, 0.1);
+      box-shadow: 0 12px 26px rgba(143, 17, 32, 0.1);
     }
 
     @keyframes cardPop {
@@ -883,88 +875,56 @@
       }
     }
 
-    .event-top {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-      flex-wrap: wrap;
-    }
-
-    .event-badge {
-      font-size: 0.74rem;
+    .event-day-title {
+      font-family: var(--font-display);
+      font-size: 1.45rem;
       font-weight: 700;
-      padding: 4px 10px;
-      border-radius: var(--radius-pill);
-      background: var(--gold-soft);
-      color: #92400e;
-      border: 1px solid rgba(212, 148, 42, 0.35);
+      color: var(--geru-deep);
+      line-height: 1.2;
+      padding-bottom: 8px;
+      border-bottom: 1.5px solid var(--border);
     }
 
-    .event-time {
-      font-size: 0.82rem;
+    .schedule-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+
+    .schedule-item {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 0.92rem;
+    }
+
+    .schedule-name {
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    .schedule-time {
       font-weight: 700;
       color: var(--geru);
-    }
-
-    .event-title {
-      font-family: var(--font-display);
-      font-size: 1.38rem;
-      font-weight: 700;
-      color: var(--geru-ink);
-      line-height: 1.24;
-    }
-
-    .event-desc {
-      font-size: 0.87rem;
-      color: var(--text-secondary);
+      white-space: nowrap;
+      font-size: 0.86rem;
     }
 
     .event-meta {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px 14px;
-      font-size: 0.8rem;
-      color: var(--text-primary);
+      font-size: 0.84rem;
+      color: var(--text-secondary);
       padding-top: 10px;
       border-top: 1px dashed var(--border-strong);
     }
 
-    .ritual-toggle {
-      align-self: flex-start;
-      margin-top: 4px;
-      padding: 7px 13px;
-      border-radius: var(--radius-pill);
-      border: 1px solid var(--border-strong);
-      background: var(--surface-warm);
-      color: var(--geru-deep);
-      font: inherit;
-      font-size: 0.78rem;
-      font-weight: 600;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      transition: background-color 0.2s ease;
-    }
-
-    .ritual-toggle:hover {
-      background: var(--geru-soft);
-    }
-
-    .ritual-drawer {
-      background: var(--gold-soft);
-      border: 1px solid rgba(212, 148, 42, 0.35);
-      border-radius: 12px;
-      padding: 12px 14px;
-      font-size: 0.83rem;
-      color: var(--text-primary);
-      line-height: 1.55;
-      animation: cardPop 0.3s var(--ease-spring);
+    .event-meta strong {
+      color: var(--geru-ink);
     }
 
     /* =========================================================
-       8. VENUE, CONTACTS, MOBILE DOCK & TOAST
+       8. VENUES, WARM REGARDS, MOBILE DOCK & TOAST
        ========================================================= */
     .venue-grid {
       display: grid;
@@ -976,120 +936,76 @@
       background: var(--surface-solid);
       border: 1px solid var(--border);
       border-radius: var(--radius-lg);
-      padding: 18px;
+      padding: 20px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .venue-kicker-pill {
+      display: inline-block;
+      align-self: center;
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      padding: 4px 12px;
+      border-radius: var(--radius-pill);
+      background: var(--gold-soft);
+      color: #92400e;
+      border: 1px solid rgba(212, 148, 42, 0.35);
     }
 
     .venue-box h3 {
       font-family: var(--font-display);
       font-size: 1.4rem;
       color: var(--geru-deep);
-      margin-bottom: 8px;
     }
 
     .venue-box p {
       font-size: 0.88rem;
       color: var(--text-secondary);
-      margin-bottom: 10px;
-    }
-
-    .travel-list {
-      list-style: none;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-      font-size: 0.86rem;
-      color: var(--text-secondary);
-    }
-
-    .travel-list li {
-      padding-left: 16px;
-      position: relative;
-    }
-
-    .travel-list li::before {
-      content: '✦';
-      position: absolute;
-      left: 0;
-      color: var(--gold);
-      font-size: 0.78rem;
-    }
-
-    .travel-list li strong {
-      color: var(--text-primary);
     }
 
     .venue-actions {
       display: flex;
       flex-direction: column;
-      gap: 10px;
-      margin-top: 14px;
+      gap: 8px;
+      margin-top: 6px;
     }
 
-    .contacts-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 12px;
-    }
-
-    .contact-card {
+    .regards-box {
       background: var(--surface-solid);
       border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 14px 16px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
+      border-radius: var(--radius-lg);
+      padding: 22px 18px;
+      text-align: center;
     }
 
-    .contact-info {
-      min-width: 0;
-    }
-
-    .contact-info strong {
-      display: block;
-      font-size: 0.9rem;
-      color: var(--geru-ink);
-    }
-
-    .contact-info span {
-      font-size: 0.82rem;
-      color: var(--text-secondary);
-    }
-
-    .copy-mini {
-      min-height: 36px;
-      padding: 6px 14px;
-      border-radius: var(--radius-pill);
-      border: 1px solid var(--border-strong);
-      background: var(--surface-warm);
+    .regards-families {
+      font-family: var(--font-display);
+      font-size: clamp(1.5rem, 5vw, 2rem);
+      font-weight: 700;
       color: var(--geru-deep);
-      font: inherit;
-      font-size: 0.8rem;
-      font-weight: 600;
-      cursor: pointer;
-      flex-shrink: 0;
-      transition: all 0.2s ease;
+      margin-bottom: 6px;
     }
 
-    .copy-mini:hover {
-      background: var(--geru);
-      border-color: var(--geru);
-      color: #fef3c7;
+    .regards-sub {
+      font-size: 0.9rem;
+      color: var(--text-secondary);
     }
 
     .closing-footer {
       text-align: center;
-      padding: 10px 12px 0;
-      color: var(--text-secondary);
-      font-size: 0.84rem;
+      padding: 8px 12px 0;
     }
 
     .closing-footer .hi {
       font-family: var(--font-devanagari);
-      font-size: 1.22rem;
-      color: var(--geru);
-      margin-bottom: 4px;
+      font-size: 1.28rem;
+      color: var(--geru-deep);
     }
 
     /* Clean 4-Item Mobile Floating Bottom Dock */
@@ -1236,15 +1152,15 @@
         border-radius: var(--radius-pill);
       }
 
-      .events-grid,
-      .venue-grid,
-      .contacts-grid {
+      .venue-grid {
         grid-template-columns: 1fr 1fr;
       }
     }
   </style>
 </head>
 <body class="curtain-locked">
+  <!-- Background wedding song (place gaura-shiv.mp3 in the same folder as index.html) -->
+  <audio id="bgMusic" src="gaura-shiv.mp3" loop preload="auto"></audio>
   <!-- Tap-to-Open Royal Envelope Curtain -->
   <div class="curtain-overlay" id="curtainOverlay" role="dialog" aria-modal="true" aria-labelledby="curtainTitle">
     <div class="curtain-panel curtain-left"></div>
@@ -1252,8 +1168,8 @@
     <div class="curtain-card">
       <p class="curtain-mantra">॥ श्री गणेशाय नमः ॥</p>
       <p class="curtain-kicker" data-i18n="curtainKicker">Kumaoni Wedding Invitation</p>
-      <h2 class="curtain-names" id="curtainTitle" data-i18n="brand">Kavya &amp; Rohan</h2>
-      <p class="curtain-date" data-i18n="curtainDate">21 February 2027 · Almora, Uttarakhand</p>
+      <h2 class="curtain-names" id="curtainTitle" data-i18n="brand">Dikshita &amp; Piyush</h2>
+      <p class="curtain-date" data-i18n="curtainDate">26 January 2027 · Ramnagar, Uttarakhand</p>
       <button type="button" class="seal-btn" id="openInviteBtn">
         <span aria-hidden="true">🪔</span>
         <span data-i18n="openInviteBtn">Tap to Open Invitation</span>
@@ -1262,7 +1178,7 @@
     </div>
   </div>
 
-  <!-- Ambient Floating Marigold Petals (Always On) -->
+  <!-- Ambient Floating Marigold Petals -->
   <div class="petals-layer" id="petalsLayer" aria-hidden="true"></div>
 
   <!-- Sticky Glassmorphic Navigation -->
@@ -1270,14 +1186,14 @@
     <div class="nav-inner">
       <a href="#invite" class="nav-brand">
         <span class="nav-dot" aria-hidden="true"></span>
-        <span data-i18n="brand">Kavya &amp; Rohan</span>
+        <span data-i18n="brand">Dikshita &amp; Piyush</span>
       </a>
       <div class="nav-right">
         <div class="nav-links" id="desktopNav">
           <a href="#invite" class="active" data-i18n="navInvite">Invite</a>
-          <a href="#events" data-i18n="navEvents">Events</a>
-          <a href="#venue" data-i18n="navVenue">Venue</a>
-          <a href="#contacts" data-i18n="navContact">Contact</a>
+          <a href="#events" data-i18n="navEvents">Programs</a>
+          <a href="#venue" data-i18n="navVenue">Venues</a>
+          <a href="#regards" data-i18n="navRegards">Regards</a>
         </div>
         <!-- Language Switcher: English / Hindi -->
         <div class="lang-switch" role="group" aria-label="Select language">
@@ -1310,26 +1226,26 @@
 
         <div class="hero-body">
           <p class="invite-lead" data-i18n="inviteLead">
-            With the blessings of our elders and the timeless grace of the Kumaon hills, we joyfully invite you to celebrate the wedding of
+            With divine blessings of Almighty &amp; elders, we cordially invite you to celebrate the wedding of
           </p>
 
           <h1 class="couple-names" id="coupleHeading">
-            <span data-i18n="brideName">Kavya Joshi</span> <span class="amp" data-i18n="amp">&amp;</span> <span data-i18n="groomName">Rohan Pant</span>
+            <span data-i18n="brideName">Dikshita</span> <span class="amp" data-i18n="amp">&amp;</span> <span data-i18n="groomName">Piyush</span>
           </h1>
 
           <div class="parents-grid">
             <div class="parent-pill" data-i18n-html="brideParents">
-              <strong>Bride:</strong> Daughter of Smt. Sunita &amp; Shri Ramesh Joshi (Almora)
+              <strong>Bride:</strong> Daughter of Smt. Manju Kandpal &amp; Shri Naveen Chand Kandpal
             </div>
             <div class="parent-pill" data-i18n-html="groomParents">
-              <strong>Groom:</strong> Son of Smt. Meena &amp; Shri Harish Pant (Haldwani)
+              <strong>Groom:</strong> Son of Smt. Champa Pandey &amp; Shri Vinod Kumar Pandey
             </div>
           </div>
 
           <div class="date-banner">
-            <span data-i18n="weddingDate">Sunday, 21 February 2027</span>
+            <span data-i18n="weddingDate">Tuesday, 26th January 2027</span>
             <span>✦</span>
-            <span data-i18n="weddingCity">Almora, Uttarakhand</span>
+            <span data-i18n="weddingCity">Ramnagar, Uttarakhand</span>
           </div>
 
           <div class="countdown-grid" aria-label="Countdown to the wedding day">
@@ -1352,14 +1268,14 @@
           </div>
 
           <div class="btn-row">
-            <a href="#events" class="btn btn-primary" data-i18n="viewEventsBtn">View Celebrations</a>
+            <a href="#events" class="btn btn-primary" data-i18n="viewEventsBtn">View Programs</a>
             <button type="button" class="btn btn-secondary" id="copyInviteBtn" data-i18n="copyInviteBtn">Copy Invite Details</button>
           </div>
 
           <div class="share-row">
             <button type="button" class="btn btn-secondary" id="addCalendarBtn" data-i18n="addCalendarBtn">Add to Calendar (.ics)</button>
             <a
-              href="https://wa.me/?text=Kavya%20Joshi%20%26%20Rohan%20Pant%20%E2%80%94%20Kumaoni%20Wedding%20Invitation%20%7C%2021%20Feb%202027%2C%20Almora%2C%20Uttarakhand"
+              href="https://wa.me/?text=Dikshita%20%26%20Piyush%20Wedding%20Invitation"
               target="_blank"
               rel="noopener noreferrer"
               class="btn btn-whatsapp"
@@ -1382,41 +1298,40 @@
       </svg>
     </div>
 
-    <!-- Ceremony Schedule Section -->
+    <!-- Programs & Ceremonies Section -->
     <section class="section-card reveal" id="events" aria-labelledby="eventsHeading">
       <div class="section-head">
         <p class="section-kicker" data-i18n="eventsKicker">Mangal Karyakram</p>
-        <h2 class="section-title" id="eventsHeading" data-i18n="eventsTitle">Wedding Celebrations</h2>
-        <p class="section-desc" data-i18n="eventsDesc">Two days of traditional Kumaoni rituals, Dhol-Damau rhythms, and mountain hospitality.</p>
+        <h2 class="section-title" id="eventsHeading" data-i18n="eventsTitle">Programs &amp; Ceremonies</h2>
       </div>
 
       <div class="filter-shell">
         <div class="filter-row" role="group" aria-label="Filter ceremonies by day">
-          <button type="button" class="filter-btn active" data-day="all" data-i18n="filterAll">All Events (4)</button>
-          <button type="button" class="filter-btn" data-day="day1" data-i18n="filterDay1">Day 1 · Feb 20</button>
-          <button type="button" class="filter-btn" data-day="day2" data-i18n="filterDay2">Day 2 · Feb 21</button>
+          <button type="button" class="filter-btn active" data-day="all" data-i18n="filterAll">All Days</button>
+          <button type="button" class="filter-btn" data-day="day1" data-i18n="filterDay1">Sun · Jan 24</button>
+          <button type="button" class="filter-btn" data-day="day2" data-i18n="filterDay2">Tue · Jan 26</button>
+          <button type="button" class="filter-btn" data-day="day3" data-i18n="filterDay3">Wed · Jan 27</button>
         </div>
       </div>
 
       <div class="events-grid" id="eventsGrid"></div>
     </section>
 
-    <!-- Venue & Travel Section -->
+    <!-- Venues Section -->
     <section class="section-card reveal" id="venue" aria-labelledby="venueHeading">
       <div class="section-head">
-        <p class="section-kicker" data-i18n="venueKicker">Location &amp; Travel</p>
-        <h2 class="section-title" id="venueHeading" data-i18n="venueTitle">Venue in the Kumaon Hills</h2>
-        <p class="section-desc" data-i18n="venueDesc">Surrounded by deodar pines with sweeping views of the snow-capped Himalayan peaks.</p>
+        <p class="section-kicker" data-i18n="venueKicker">Locations</p>
+        <h2 class="section-title" id="venueHeading" data-i18n="venueTitle">Wedding Venues</h2>
       </div>
 
       <div class="venue-grid">
         <div class="venue-box">
-          <h3 data-i18n="venueName">Shivalik Heritage Lawn</h3>
-          <p data-i18n="venueAddr">Binsar Road, Kasar Devi Ridge, Almora, Uttarakhand 263601</p>
-          <p data-i18n="venueNote">Complimentary valet parking and shuttle pick-up from Mall Road are arranged for all wedding guests.</p>
+          <span class="venue-kicker-pill" data-i18n="venue1Date">Sun, 24 Jan 2027</span>
+          <h3 data-i18n="venue1Name">Devidutt Bhawan, Modinagar</h3>
+          <p data-i18n="venue1Addr">Our Residence, Devidutt Bhawan, Gali No. 3, Santpura, Govindpuri, Modinagar</p>
           <div class="venue-actions">
             <a
-              href="https://www.google.com/maps/search/?api=1&query=Almora+Uttarakhand+263601"
+              href="https://www.google.com/maps/search/?api=1&query=Santpura+Govindpuri+Modinagar"
               target="_blank"
               rel="noopener noreferrer"
               class="btn btn-primary"
@@ -1424,57 +1339,53 @@
             >
               Open in Google Maps
             </a>
-            <button type="button" class="btn btn-secondary" id="copyAddressBtn" data-i18n="copyAddrBtn">Copy Address</button>
+            <button type="button" class="btn btn-secondary" id="copyModinagarBtn" data-i18n="copyAddrBtn">Copy Address</button>
           </div>
         </div>
 
         <div class="venue-box">
-          <h3 data-i18n="travelTitle">Reaching Almora</h3>
-          <ul class="travel-list">
-            <li data-i18n-html="travelRail"><strong>Nearest Railhead:</strong> Kathgodam Railway Station (~82 km, 3 hrs scenic drive).</li>
-            <li data-i18n-html="travelAir"><strong>Nearest Airport:</strong> Pantnagar Airport (~115 km, 4 hrs by cab).</li>
-            <li data-i18n-html="travelWeather"><strong>Weather Tip:</strong> Late February brings crisp mountain air (8°C–18°C)—pack a warm shawl or jacket for evenings.</li>
-          </ul>
+          <span class="venue-kicker-pill" data-i18n="venue2Date">Tue, 26 Jan 2027</span>
+          <h3 data-i18n="venue2Name">Atithi Stays, Ramnagar</h3>
+          <p data-i18n="venue2Addr">Atithi Stays, near Vasant Vihar, Chorpani, Ramnagar, Uttarakhand</p>
+          <div class="venue-actions">
+            <a
+              href="https://www.google.com/maps/search/?api=1&query=Atithi+Stays+Chorpani+Ramnagar+Uttarakhand"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary"
+              data-i18n="openMapsBtn"
+            >
+              Open in Google Maps
+            </a>
+            <button type="button" class="btn btn-secondary" id="copyRamnagarBtn" data-i18n="copyAddrBtn">Copy Address</button>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- Family Contacts -->
-    <section class="section-card reveal" id="contacts" aria-labelledby="contactsHeading">
+    <!-- Warm Regards -->
+    <section class="section-card reveal" id="regards" aria-labelledby="regardsHeading">
       <div class="section-head">
-        <p class="section-kicker" data-i18n="contactsKicker">Need Help?</p>
-        <h2 class="section-title" id="contactsHeading" data-i18n="contactsTitle">Family Coordinators</h2>
+        <p class="section-kicker" data-i18n="regardsKicker">Warm Regards</p>
+        <h2 class="section-title" id="regardsHeading" data-i18n="regardsTitle">With Love &amp; Blessings</h2>
       </div>
-      <div class="contacts-grid">
-        <div class="contact-card">
-          <div class="contact-info">
-            <strong data-i18n="joshiFamily">Joshi Family (Bride's Side)</strong>
-            <span data-i18n="joshiPhone">+91 98100 12345 · Almora</span>
-          </div>
-          <button type="button" class="copy-mini" data-copy="+91 98100 12345" data-i18n="copyShort">Copy</button>
-        </div>
-        <div class="contact-card">
-          <div class="contact-info">
-            <strong data-i18n="pantFamily">Pant Family (Groom's Side)</strong>
-            <span data-i18n="pantPhone">+91 98100 67890 · Haldwani</span>
-          </div>
-          <button type="button" class="copy-mini" data-copy="+91 98100 67890" data-i18n="copyShort">Copy</button>
-        </div>
+      <div class="regards-box">
+        <p class="regards-families" data-i18n="regardsFamilies">Kandpal &amp; Pandey Families</p>
+        <p class="regards-sub" data-i18n="regardsSub">With best compliments from family and friends</p>
       </div>
     </section>
 
     <footer class="closing-footer reveal">
       <p class="hi">आप सभी का स्नेहपूर्ण स्वागत है</p>
-      <p data-i18n="footerNote">Sample Kumaoni Wedding Invitation · Modern Mobile-First UI/UX</p>
     </footer>
   </main>
 
   <!-- Clean 4-Item Mobile Floating Bottom Dock -->
   <nav class="mobile-dock" id="mobileDock" aria-label="Mobile quick navigation">
     <a href="#invite" class="dock-item active" data-i18n="navInvite">Invite</a>
-    <a href="#events" class="dock-item" data-i18n="navEvents">Events</a>
-    <a href="#venue" class="dock-item" data-i18n="navVenue">Venue</a>
-    <a href="#contacts" class="dock-item" data-i18n="navContact">Contact</a>
+    <a href="#events" class="dock-item" data-i18n="navEvents">Programs</a>
+    <a href="#venue" class="dock-item" data-i18n="navVenue">Venues</a>
+    <a href="#regards" class="dock-item" data-i18n="navRegards">Regards</a>
   </nav>
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
@@ -1485,138 +1396,111 @@
     // =========================================================
     const TRANSLATIONS = {
       en: {
-        pageTitle: 'Kavya & Rohan — Kumaoni Wedding Invitation',
-        brand: 'Kavya & Rohan',
+        pageTitle: 'Dikshita & Piyush — Kumaoni Wedding Invitation',
+        brand: 'Dikshita & Piyush',
         curtainKicker: 'Kumaoni Wedding Invitation',
-        curtainDate: '21 February 2027 · Almora, Uttarakhand',
+        curtainDate: '26 January 2027 · Ramnagar, Uttarakhand',
         openInviteBtn: 'Tap to Open Invitation',
         curtainHint: 'Opens with a gentle auspicious temple chime',
         navInvite: 'Invite',
-        navEvents: 'Events',
-        navVenue: 'Venue',
-        navContact: 'Contact',
+        navEvents: 'Programs',
+        navVenue: 'Venues',
+        navRegards: 'Regards',
         subtitleTag: 'शुभ विवाह · Kumaoni Wedding Invitation',
-        inviteLead: 'With the blessings of our elders and the timeless grace of the Kumaon hills, we joyfully invite you to celebrate the wedding of',
-        brideName: 'Kavya Joshi',
+        inviteLead: 'With divine blessings of Almighty & elders, we cordially invite you to celebrate the wedding of',
+        brideName: 'Dikshita',
         amp: '&',
-        groomName: 'Rohan Pant',
-        brideParents: '<strong>Bride:</strong> Daughter of Smt. Sunita &amp; Shri Ramesh Joshi (Almora)',
-        groomParents: '<strong>Groom:</strong> Son of Smt. Meena &amp; Shri Harish Pant (Haldwani)',
-        weddingDate: 'Sunday, 21 February 2027',
-        weddingCity: 'Almora, Uttarakhand',
+        groomName: 'Piyush',
+        brideParents: '<strong>Bride:</strong> Daughter of Smt. Manju Kandpal &amp; Shri Naveen Chand Kandpal',
+        groomParents: '<strong>Groom:</strong> Son of Smt. Champa Pandey &amp; Shri Vinod Kumar Pandey',
+        weddingDate: 'Tuesday, 26th January 2027',
+        weddingCity: 'Ramnagar, Uttarakhand',
         cdDaysLabel: 'Days',
         cdHoursLabel: 'Hours',
         cdMinsLabel: 'Mins',
         cdSecsLabel: 'Secs',
-        viewEventsBtn: 'View Celebrations',
+        viewEventsBtn: 'View Programs',
         copyInviteBtn: 'Copy Invite Details',
         addCalendarBtn: 'Add to Calendar (.ics)',
         whatsappBtn: 'Share on WhatsApp',
         eventsKicker: 'Mangal Karyakram',
-        eventsTitle: 'Wedding Celebrations',
-        eventsDesc: 'Two days of traditional Kumaoni rituals, Dhol-Damau rhythms, and mountain hospitality.',
-        filterAll: 'All Events (4)',
-        filterDay1: 'Day 1 · Feb 20',
-        filterDay2: 'Day 2 · Feb 21',
+        eventsTitle: 'Programs & Ceremonies',
+        filterAll: 'All Days',
+        filterDay1: 'Sun · Jan 24',
+        filterDay2: 'Tue · Jan 26',
+        filterDay3: 'Wed · Jan 27',
         venueLabel: 'Venue:',
-        attireLabel: 'Attire:',
-        ritualMore: 'About this Kumaoni Ritual',
-        ritualLess: 'Hide Ritual Note',
-        venueKicker: 'Location & Travel',
-        venueTitle: 'Venue in the Kumaon Hills',
-        venueDesc: 'Surrounded by deodar pines with sweeping views of the snow-capped Himalayan peaks.',
-        venueName: 'Shivalik Heritage Lawn',
-        venueAddr: 'Binsar Road, Kasar Devi Ridge, Almora, Uttarakhand 263601',
-        venueNote: 'Complimentary valet parking and shuttle pick-up from Mall Road are arranged for all wedding guests.',
+        venueKicker: 'Locations',
+        venueTitle: 'Wedding Venues',
+        venue1Date: 'Sun, 24 Jan 2027',
+        venue1Name: 'Devidutt Bhawan, Modinagar',
+        venue1Addr: 'Our Residence, Devidutt Bhawan, Gali No. 3, Santpura, Govindpuri, Modinagar',
+        venue2Date: 'Tue, 26 Jan 2027',
+        venue2Name: 'Atithi Stays, Ramnagar',
+        venue2Addr: 'Atithi Stays, near Vasant Vihar, Chorpani, Ramnagar, Uttarakhand',
         openMapsBtn: 'Open in Google Maps',
         copyAddrBtn: 'Copy Address',
-        travelTitle: 'Reaching Almora',
-        travelRail: '<strong>Nearest Railhead:</strong> Kathgodam Railway Station (~82 km, 3 hrs scenic drive).',
-        travelAir: '<strong>Nearest Airport:</strong> Pantnagar Airport (~115 km, 4 hrs by cab).',
-        travelWeather: '<strong>Weather Tip:</strong> Late February brings crisp mountain air (8°C–18°C)—pack a warm shawl or jacket for evenings.',
-        contactsKicker: 'Need Help?',
-        contactsTitle: 'Family Coordinators',
-        joshiFamily: "Joshi Family (Bride's Side)",
-        joshiPhone: '+91 98100 12345 · Almora',
-        pantFamily: "Pant Family (Groom's Side)",
-        pantPhone: '+91 98100 67890 · Haldwani',
-        copyShort: 'Copy',
-        footerNote: 'Sample Kumaoni Wedding Invitation · Modern Mobile-First UI/UX',
-        toastInviteCopied: 'Invitation summary copied to clipboard!',
+        regardsKicker: 'Warm Regards',
+        regardsTitle: 'With Love & Blessings',
+        regardsFamilies: 'Kandpal & Pandey Families',
+        regardsSub: 'With best compliments from family and friends',
+        toastInviteCopied: 'Invitation details copied to clipboard!',
         toastAddrCopied: 'Venue address copied!',
         toastCalendar: 'Wedding calendar event (.ics) downloaded!',
-        toastSoundOn: 'Temple chime enabled',
-        toastSoundOff: 'Sound muted',
-        toastCopiedPrefix: 'Copied ',
         toastLang: 'Switched to English',
-        copyInviteText: 'Kavya Joshi & Rohan Pant — Kumaoni Wedding Invitation\nDates: Feb 20–21, 2027\nVenue: Shivalik Heritage Lawn, Binsar Road, Almora, Uttarakhand',
-        events: [
+        copyInviteText: 'Dikshita Kandpal & Piyush Pandey — Kumaoni Wedding Invitation\n\nSunday, 24th January 2027\n• Ganesh Pujan / Sual Pathai — 10:00 AM\n• Ladies Sangeet — 03:00 PM\n• Mehandi — 06:00 PM\n• Dinner — 07:00 PM\nVenue: Our Residence, Devidutt Bhawan, Gali No. 3, Santpura, Govindpuri, Modinagar\n\nTuesday, 26th January 2027\n• Haldi — 10:00 AM\n• Barat Swagat — 07:00 PM\n• Dinner — 08:00 PM\nVenue: Atithi Stays, near Vasant Vihar, Chorpani, Ramnagar, Uttarakhand\n\nWednesday, 27th January 2027\n• Vidai (Taron Ki Chhaon Mein) — Early Morning\n\nWarm Regards: Kandpal & Pandey Families',
+        days: [
           {
-            id: 'suwal',
-            day: 'day1',
-            dayLabel: 'Sat · Feb 20',
-            time: '10:30 AM',
-            title: 'Suwal Pathai & Ganesh Pujan',
-            desc: 'Traditional Kumaoni auspicious sweet-making ceremony accompanied by Mangal Geet and family blessings.',
-            venue: 'Joshi Residence, Mall Road',
-            attire: 'Yellow / Pichora',
-            ritualNote: 'In Kumaon, Suwal Pathai marks the formal start of wedding festivities. Women dressed in bright Pichoras roll delicate sun-dried flour discs (suwals) while singing traditional Shakun Akhar blessings.'
+            id: 'day1',
+            title: 'Sunday, 24th January 2027',
+            items: [
+              { name: 'Ganesh Pujan / Sual Pathai', time: '10:00 AM' },
+              { name: 'Ladies Sangeet', time: '03:00 PM' },
+              { name: 'Mehandi', time: '06:00 PM' },
+              { name: 'Dinner', time: '07:00 PM' }
+            ],
+            venue: 'Our Residence, Devidutt Bhawan, Gali No. 3, Santpura, Govindpuri, Modinagar'
           },
           {
-            id: 'haldi',
-            day: 'day1',
-            dayLabel: 'Sat · Feb 20',
-            time: '4:00 PM',
-            title: 'Haldi Haath & Mehandi',
-            desc: 'An afternoon of turmeric blessings, marigold decor, henna art, and Kumaoni folk melodies.',
-            venue: 'Deodar Courtyard, Almora',
-            attire: 'Mustard & Festive Folk',
-            ritualNote: 'Elders bless the bride and groom with fragrant turmeric paste symbolizing purity and prosperity, followed by joyful folk songs and henna designs.'
+            id: 'day2',
+            title: 'Tuesday, 26th January 2027',
+            items: [
+              { name: 'Haldi', time: '10:00 AM' },
+              { name: 'Barat Swagat', time: '07:00 PM' },
+              { name: 'Dinner', time: '08:00 PM' }
+            ],
+            venue: 'Atithi Stays, near Vasant Vihar, Chorpani, Ramnagar, Uttarakhand'
           },
           {
-            id: 'barat',
-            day: 'day2',
-            dayLabel: 'Sun · Feb 21',
-            time: '10:00 AM',
-            title: 'Barat Swagat (Dhol-Damau & Chholiya)',
-            desc: 'Grand welcome of the groom’s procession with traditional Dhol-Damau beats and vibrant Chholiya dancers.',
-            venue: 'Shivalik Heritage Lawn',
-            attire: 'Kumaoni Pichora / Ethnic',
-            ritualNote: 'Chholiya is a centuries-old Kumaoni sword-and-shield folk dance performed ahead of the Barat to ward off negativity and bring festive energy to the procession.'
-          },
-          {
-            id: 'pheras',
-            day: 'day2',
-            dayLabel: 'Sun · Feb 21',
-            time: '12:15 PM',
-            title: 'Pheras, Aashirwad & Kumaoni Dham',
-            desc: 'Sacred wedding vows overlooking the Himalayas, followed by a traditional Kumaoni festive lunch.',
-            venue: 'Shivalik Heritage Lawn',
-            attire: 'Festive Traditional',
-            ritualNote: 'Following the sacred Vedic Pheras, guests enjoy a wholesome Kumaoni feast featuring classics like Aloo ke Gutke, Bhang ki Chutney, Kumaoni Raita, and Singori sweets.'
+            id: 'day3',
+            title: 'Wednesday, 27th January 2027',
+            items: [
+              { name: 'Vidai (Taron Ki Chhaon Mein)', time: 'Early Morning' }
+            ],
+            venue: 'Atithi Stays, near Vasant Vihar, Chorpani, Ramnagar, Uttarakhand'
           }
         ]
       },
       hi: {
-        pageTitle: 'काव्या एवं रोहन — कुमाऊँनी विवाह निमंत्रण',
-        brand: 'काव्या एवं रोहन',
+        pageTitle: 'दीक्षिता एवं पीयूष — कुमाऊँनी विवाह निमंत्रण',
+        brand: 'दीक्षिता एवं पीयूष',
         curtainKicker: 'कुमाऊँनी पावन विवाह निमंत्रण',
-        curtainDate: '21 फ़रवरी 2027 · अल्मोड़ा, उत्तराखंड',
+        curtainDate: '26 जनवरी 2027 · रामनगर, उत्तराखंड',
         openInviteBtn: 'निमंत्रण खोलें',
         curtainHint: 'मधुर मंगल घंटी की ध्वनि के साथ खुलेगा',
         navInvite: 'निमंत्रण',
         navEvents: 'कार्यक्रम',
         navVenue: 'स्थल',
-        navContact: 'संपर्क',
+        navRegards: 'दर्शनाभिलाषी',
         subtitleTag: 'शुभ विवाह · कुमाऊँनी पावन निमंत्रण',
-        inviteLead: 'बड़ों के आशीर्वाद और कुमाऊँ की पावन वादियों के सान्निध्य में, हम आपको स्नेहपूर्वक आमंत्रित करते हैं',
-        brideName: 'काव्या जोशी',
+        inviteLead: 'ईश्वर की असीम कृपा एवं बड़ों के आशीर्वाद से, हम आपको स्नेहपूर्वक आमंत्रित करते हैं',
+        brideName: 'दीक्षिता',
         amp: 'एवं',
-        groomName: 'रोहन पंत',
-        brideParents: '<strong>वधू:</strong> सुपुत्री श्रीमती सुनीता एवं श्री रमेश जोशी (अल्मोड़ा)',
-        groomParents: '<strong>वर:</strong> सुपुत्र श्रीमती मीना एवं श्री हरीश पंत (हल्द्वानी)',
-        weddingDate: 'रविवार, 21 फ़रवरी 2027',
-        weddingCity: 'अल्मोड़ा, उत्तराखंड',
+        groomName: 'पीयूष',
+        brideParents: '<strong>वधू:</strong> सुपुत्री श्रीमती मंजू काण्डपाल एवं श्री नवीन चन्द्र काण्डपाल',
+        groomParents: '<strong>वर:</strong> सुपुत्र श्रीमती चम्पा पाण्डेय एवं श्री विनोद कुमार पाण्डेय',
+        weddingDate: 'मंगलवार, 26 जनवरी 2027',
+        weddingCity: 'रामनगर, उत्तराखंड',
         cdDaysLabel: 'दिन',
         cdHoursLabel: 'घंटे',
         cdMinsLabel: 'मिनट',
@@ -1626,87 +1510,60 @@
         addCalendarBtn: 'कैलेंडर में जोड़ें (.ics)',
         whatsappBtn: 'व्हाट्सऐप पर साझा करें',
         eventsKicker: 'मांगलिक कार्यक्रम',
-        eventsTitle: 'विवाह उत्सव',
-        eventsDesc: 'दो दिनों के पारंपरिक कुमाऊँनी रीति-रिवाज़, ढोल-दमाऊ की गूँज और पहाड़ी आतिथ्य।',
-        filterAll: 'सभी कार्यक्रम (4)',
-        filterDay1: 'दिन 1 · 20 फ़रवरी',
-        filterDay2: 'दिन 2 · 21 फ़रवरी',
+        eventsTitle: 'कार्यक्रम एवं रस्में',
+        filterAll: 'सभी दिन',
+        filterDay1: 'रविवार · 24 जनवरी',
+        filterDay2: 'मंगलवार · 26 जनवरी',
+        filterDay3: 'बुधवार · 27 जनवरी',
         venueLabel: 'स्थान:',
-        attireLabel: 'परिधान:',
-        ritualMore: 'इस कुमाऊँनी रस्म के बारे में जानें',
-        ritualLess: 'रस्म विवरण छिपाएँ',
-        venueKicker: 'स्थान एवं यात्रा',
-        venueTitle: 'विवाह स्थल — कुमाऊँ की वादियाँ',
-        venueDesc: 'देवदार के पेड़ों और हिमालय की हिमाच्छादित चोटियों के मनमोहक दृश्य के मध्य।',
-        venueName: 'शिवालिक हेरिटेज लॉन',
-        venueAddr: 'बिनसर रोड, कसार देवी रिज, अल्मोड़ा, उत्तराखंड 263601',
-        venueNote: 'सभी अतिथियों के लिए निःशुल्क वैलेट पार्किंग और मॉल रोड से शटल सुविधा उपलब्ध है।',
+        venueKicker: 'स्थान विवरण',
+        venueTitle: 'विवाह स्थल',
+        venue1Date: 'रविवार, 24 जनवरी 2027',
+        venue1Name: 'देवीदत्त भवन, मोदीनगर',
+        venue1Addr: 'हमारा निवास, देवीदत्त भवन, गली नं. 3, संतपुरा, गोविन्दपुरी, मोदीनगर',
+        venue2Date: 'मंगलवार, 26 जनवरी 2027',
+        venue2Name: 'अतिथि स्टेज़, रामनगर',
+        venue2Addr: 'अतिथि स्टेज़, वसंत विहार के पास, चोरपानी, रामनगर, उत्तराखंड',
         openMapsBtn: 'गूगल मैप्स में खोलें',
         copyAddrBtn: 'पता कॉपी करें',
-        travelTitle: 'अल्मोड़ा कैसे पहुँचें',
-        travelRail: '<strong>निकटतम रेलवे स्टेशन:</strong> काठगोदाम रेलवे स्टेशन (~82 किमी, 3 घंटे की सुंदर यात्रा)।',
-        travelAir: '<strong>निकटतम हवाई अड्डा:</strong> पंतनगर एयरपोर्ट (~115 किमी, 4 घंटे कैब द्वारा)।',
-        travelWeather: '<strong>मौसम सुझाव:</strong> फ़रवरी के अंत में पहाड़ी हवा ठंडी रहती है (8°C–18°C)—शाम के लिए शॉल या जैकेट साथ रखें।',
-        contactsKicker: 'सहायता हेतु',
-        contactsTitle: 'पारिवारिक संपर्क',
-        joshiFamily: 'जोशी परिवार (वधू पक्ष)',
-        joshiPhone: '+91 98100 12345 · अल्मोड़ा',
-        pantFamily: 'पंत परिवार (वर पक्ष)',
-        pantPhone: '+91 98100 67890 · हल्द्वानी',
-        copyShort: 'कॉपी',
-        footerNote: 'नमूना कुमाऊँनी विवाह निमंत्रण · आधुनिक मोबाइल-फर्स्ट डिज़ाइन',
+        regardsKicker: 'स्नेहपूर्ण निवेदन',
+        regardsTitle: 'दर्शनाभिलाषी',
+        regardsFamilies: 'काण्डपाल एवं पाण्डेय परिवार',
+        regardsSub: 'समस्त परिवारजन एवं मित्रगणों की ओर से सादर',
         toastInviteCopied: 'निमंत्रण विवरण कॉपी हो गया!',
         toastAddrCopied: 'विवाह स्थल का पता कॉपी हो गया!',
         toastCalendar: 'विवाह कैलेंडर फ़ाइल (.ics) डाउनलोड हो गई!',
-        toastSoundOn: 'मंगल घंटी ध्वनि चालू',
-        toastSoundOff: 'ध्वनि बंद की गई',
-        toastCopiedPrefix: 'कॉपी किया गया: ',
         toastLang: 'भाषा हिंदी में बदली गई',
-        copyInviteText: 'काव्या जोशी एवं रोहन पंत — कुमाऊँनी विवाह निमंत्रण\nतिथि: 20–21 फ़रवरी 2027\nस्थल: शिवालिक हेरिटेज लॉन, बिनसर रोड, अल्मोड़ा, उत्तराखंड',
-        events: [
+        copyInviteText: 'दीक्षिता काण्डपाल एवं पीयूष पाण्डेय — कुमाऊँनी विवाह निमंत्रण\n\nरविवार, 24 जनवरी 2027\n• गणेश पूजन / सुवाल पथाई — प्रातः 10:00 बजे\n• महिला संगीत — दोपहर 03:00 बजे\n• मेहंदी — सायं 06:00 बजे\n• प्रीतिभोज — सायं 07:00 बजे\nस्थान: हमारा निवास, देवीदत्त भवन, गली नं. 3, संतपुरा, गोविन्दपुरी, मोदीनगर\n\nमंगलवार, 26 जनवरी 2027\n• हल्दी — प्रातः 10:00 बजे\n• बारात स्वागत — सायं 07:00 बजे\n• प्रीतिभोज — रात्रि 08:00 बजे\nस्थान: अतिथि स्टेज़, वसंत विहार के पास, चोरपानी, रामनगर, उत्तराखंड\n\nबुधवार, 27 जनवरी 2027\n• विदाई (तारों की छाँव में) — प्रातः काल\n\nदर्शनाभिलाषी: काण्डपाल एवं पाण्डेय परिवार',
+        days: [
           {
-            id: 'suwal',
-            day: 'day1',
-            dayLabel: 'शनिवार · 20 फ़रवरी',
-            time: 'प्रातः 10:30 बजे',
-            title: 'सुवाल पथाई एवं गणेश पूजन',
-            desc: 'मांगलिक गीतों और पारिवारिक आशीर्वाद के साथ पारंपरिक कुमाऊँनी सुवाल पथाई रस्म।',
-            venue: 'जोशी निवास, मॉल रोड',
-            attire: 'पीला परिधान / पिछौड़ा',
-            ritualNote: 'कुमाऊँ में सुवाल पथाई विवाह उत्सव की शुभ शुरुआत का प्रतीक है। पारंपरिक पिछौड़ा पहने महिलाएँ शकुन आखर गाते हुए सुवाल तैयार करती हैं।'
+            id: 'day1',
+            title: 'रविवार, 24 जनवरी 2027',
+            items: [
+              { name: 'गणेश पूजन / सुवाल पथाई', time: 'प्रातः 10:00 बजे' },
+              { name: 'महिला संगीत', time: 'दोपहर 03:00 बजे' },
+              { name: 'मेहंदी', time: 'सायं 06:00 बजे' },
+              { name: 'प्रीतिभोज', time: 'सायं 07:00 बजे' }
+            ],
+            venue: 'हमारा निवास, देवीदत्त भवन, गली नं. 3, संतपुरा, गोविन्दपुरी, मोदीनगर'
           },
           {
-            id: 'haldi',
-            day: 'day1',
-            dayLabel: 'शनिवार · 20 फ़रवरी',
-            time: 'सायं 4:00 बजे',
-            title: 'हल्दी हाथ एवं मेहंदी',
-            desc: 'हल्दी की रस्म, गेंदे के फूलों की सजावट, मेहंदी और कुमाऊँनी लोक संगीत की शाम।',
-            venue: 'देवदार प्रांगण, अल्मोड़ा',
-            attire: 'पीला एवं पारंपरिक परिधान',
-            ritualNote: 'बड़े-बुज़ुर्ग वर-वधू को शुभता और समृद्धि के प्रतीक रूप में हल्दी लगाकर आशीर्वाद देते हैं, जिसके साथ लोकगीत और मेहंदी का आनंद लिया जाता है।'
+            id: 'day2',
+            title: 'मंगलवार, 26 जनवरी 2027',
+            items: [
+              { name: 'हल्दी', time: 'प्रातः 10:00 बजे' },
+              { name: 'बारात स्वागत', time: 'सायं 07:00 बजे' },
+              { name: 'प्रीतिभोज', time: 'रात्रि 08:00 बजे' }
+            ],
+            venue: 'अतिथि स्टेज़, वसंत विहार के पास, चोरपानी, रामनगर, उत्तराखंड'
           },
           {
-            id: 'barat',
-            day: 'day2',
-            dayLabel: 'रविवार · 21 फ़रवरी',
-            time: 'प्रातः 10:00 बजे',
-            title: 'बारात स्वागत (ढोल-दमाऊ एवं छोलिया)',
-            desc: 'पारंपरिक ढोल-दमाऊ की थाप और छोलिया नृत्य के साथ बारात का भव्य स्वागत।',
-            venue: 'शिवालिक हेरिटेज लॉन',
-            attire: 'कुमाऊँनी पिछौड़ा / पारंपरिक',
-            ritualNote: 'छोलिया कुमाऊँ का सदियों पुराना पारंपरिक लोक नृत्य है, जो बारात के आगे शुभता और उत्साह का संचार करता है।'
-          },
-          {
-            id: 'pheras',
-            day: 'day2',
-            dayLabel: 'रविवार · 21 फ़रवरी',
-            time: 'दोपहर 12:15 बजे',
-            title: 'फेरे, आशीर्वाद एवं कुमाऊँनी धाम',
-            desc: 'हिमालय के पावन साक्ष्य में सात फेरे, तत्पश्चात पारंपरिक कुमाऊँनी प्रीतिभोज।',
-            venue: 'शिवालिक हेरिटेज लॉन',
-            attire: 'उत्सव पारंपरिक परिधान',
-            ritualNote: 'पावन वैदिक फेरों के पश्चात अतिथियों के लिए आलू के गुटके, भाँग की चटनी, कुमाऊँनी रायता और सिंगोरी जैसे पारंपरिक व्यंजन परोसे जाएँगे।'
+            id: 'day3',
+            title: 'बुधवार, 27 जनवरी 2027',
+            items: [
+              { name: 'विदाई (तारों की छाँव में)', time: 'प्रातः काल' }
+            ],
+            venue: 'अतिथि स्टेज़, वसंत विहार के पास, चोरपानी, रामनगर, उत्तराखंड'
           }
         ]
       }
@@ -1720,7 +1577,8 @@
     const eventsGrid = document.getElementById('eventsGrid');
     const filterButtons = document.querySelectorAll('.filter-btn');
     const copyInviteBtn = document.getElementById('copyInviteBtn');
-    const copyAddressBtn = document.getElementById('copyAddressBtn');
+    const copyModinagarBtn = document.getElementById('copyModinagarBtn');
+    const copyRamnagarBtn = document.getElementById('copyRamnagarBtn');
     const addCalendarBtn = document.getElementById('addCalendarBtn');
     const whatsappShareBtn = document.getElementById('whatsappShareBtn');
     const langEnBtn = document.getElementById('langEn');
@@ -1732,7 +1590,6 @@
 
     let currentLang = 'en';
     let activeDay = 'all';
-    const expandedRituals = new Set();
     let toastTimer = null;
 
     function showToast(msg) {
@@ -1765,14 +1622,36 @@
       } catch (_) {}
     }
 
-    // Tap-to-Open Envelope Curtain Handler
+    // Tap-to-Open Envelope Curtain Handler (plays music only when opened)
+    const bgMusic = document.getElementById('bgMusic');
+    let inviteOpened = false;
+
     openInviteBtn.addEventListener('click', () => {
-      playTempleChime();
+      inviteOpened = true;
+      if (bgMusic) {
+        bgMusic.volume = 0.7;
+        bgMusic.play().catch(() => {
+          // Falls back quietly to gentle chime until gaura-shiv.mp3 is added beside index.html
+          playTempleChime();
+        });
+      } else {
+        playTempleChime();
+      }
       curtainOverlay.classList.add('opening');
       document.body.classList.remove('curtain-locked');
       setTimeout(() => {
         curtainOverlay.classList.add('hidden');
       }, 900);
+    });
+
+    // Pause song when guest switches tabs/apps, resume when they return
+    document.addEventListener('visibilitychange', () => {
+      if (!bgMusic || !inviteOpened) return;
+      if (document.hidden) {
+        bgMusic.pause();
+      } else {
+        bgMusic.play().catch(() => {});
+      }
     });
 
     function copyText(text, successMsg) {
@@ -1852,7 +1731,7 @@
     });
 
     // =========================================================
-    // 4. AMBIENT MARIGOLD PETALS (ALWAYS ON, SAFE BOUNDS)
+    // 4. AMBIENT MARIGOLD PETALS
     // =========================================================
     function initPetals() {
       const count = 12;
@@ -1869,7 +1748,6 @@
 
     initPetals();
 
-    // Subtle 3D tilt on hero artwork for pointer devices
     heroFrame.addEventListener('mousemove', (e) => {
       const rect = heroFrame.getBoundingClientRect();
       const x = (e.clientX - rect.left) / rect.width - 0.5;
@@ -1904,7 +1782,7 @@
 
     document.querySelectorAll('.reveal').forEach((el) => revealObserver.observe(el));
 
-    const navSections = ['invite', 'events', 'venue', 'contacts'];
+    const navSections = ['invite', 'events', 'venue', 'regards'];
     const navObserver = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
@@ -1925,9 +1803,9 @@
     });
 
     // =========================================================
-    // 6. LIVE COUNTDOWN WITH TICK PULSE
+    // 6. LIVE COUNTDOWN TO 26 JANUARY 2027 (BARAT SWAGAT 7:00 PM IST)
     // =========================================================
-    const weddingDate = new Date('2027-02-21T10:00:00+05:30').getTime();
+    const weddingDate = new Date('2027-01-26T19:00:00+05:30').getTime();
     const cdSecsEl = document.getElementById('cdSecs');
 
     function updateCountdown() {
@@ -1951,49 +1829,35 @@
     setInterval(updateCountdown, 1000);
 
     // =========================================================
-    // 7. CEREMONY EVENTS, FILTERING & RITUAL EXPLAINER DRAWERS
+    // 7. CLEAN DAY-WISE PROGRAMS & FILTERING
     // =========================================================
     function renderEvents() {
       const t = TRANSLATIONS[currentLang];
-      const list = t.events;
-      const filtered = activeDay === 'all' ? list : list.filter((e) => e.day === activeDay);
+      const list = t.days;
+      const filtered = activeDay === 'all' ? list : list.filter((d) => d.id === activeDay);
       eventsGrid.innerHTML = filtered
-        .map((ev, idx) => {
-          const isOpen = expandedRituals.has(ev.id);
-          return `
+        .map(
+          (day, idx) => `
           <article class="event-card" style="animation-delay: ${idx * 70}ms">
-            <div class="event-top">
-              <span class="event-badge">${ev.dayLabel}</span>
-              <span class="event-time">${ev.time}</span>
-            </div>
-            <h3 class="event-title">${ev.title}</h3>
-            <p class="event-desc">${ev.desc}</p>
-            <div class="event-meta">
-              <span><strong>${t.venueLabel}</strong> ${ev.venue}</span>
-              <span><strong>${t.attireLabel}</strong> ${ev.attire}</span>
-            </div>
-            <button type="button" class="ritual-toggle" data-ritual-id="${ev.id}" aria-expanded="${isOpen}">
-              <span>${isOpen ? '−' : '+'}</span>
-              <span>${isOpen ? t.ritualLess : t.ritualMore}</span>
-            </button>
-            ${isOpen ? `<div class="ritual-drawer">${ev.ritualNote}</div>` : ''}
+            <h3 class="event-day-title">${day.title}</h3>
+            <ul class="schedule-list">
+              ${day.items
+                .map(
+                  (item) => `
+                <li class="schedule-item">
+                  <span class="schedule-name">${item.name}</span>
+                  <span class="schedule-time">${item.time}</span>
+                </li>
+              `
+                )
+                .join('')}
+            </ul>
+            <p class="event-meta"><strong>${t.venueLabel}</strong> ${day.venue}</p>
           </article>
-        `;
-        })
+        `
+        )
         .join('');
     }
-
-    eventsGrid.addEventListener('click', (e) => {
-      const btn = e.target.closest('.ritual-toggle');
-      if (!btn) return;
-      const id = btn.dataset.ritualId;
-      if (expandedRituals.has(id)) {
-        expandedRituals.delete(id);
-      } else {
-        expandedRituals.add(id);
-      }
-      renderEvents();
-    });
 
     filterButtons.forEach((btn) => {
       btn.addEventListener('click', () => {
@@ -2012,13 +1876,13 @@
         'VERSION:2.0',
         'PRODID:-//Kumaoni Wedding Invite//EN',
         'BEGIN:VEVENT',
-        'UID:kavya-rohan-wedding-2027@almora',
-        'DTSTAMP:20261213T120000Z',
-        'DTSTART:20270221T043000Z',
-        'DTEND:20270221T103000Z',
-        'SUMMARY:Kavya & Rohan — Kumaoni Wedding',
-        'LOCATION:Shivalik Heritage Lawn, Binsar Road, Almora, Uttarakhand 263601',
-        'DESCRIPTION:Join us for Barat Swagat (10:00 AM), Pheras (12:15 PM), and Kumaoni Dham in Almora.',
+        'UID:dikshita-piyush-wedding-2027@ramnagar',
+        'DTSTAMP:20261217T120000Z',
+        'DTSTART:20270126T043000Z',
+        'DTEND:20270126T170000Z',
+        'SUMMARY:Dikshita Kandpal & Piyush Pandey — Kumaoni Wedding',
+        'LOCATION:Atithi Stays, near Vasant Vihar, Chorpani, Ramnagar, Uttarakhand',
+        'DESCRIPTION:Haldi (10:00 AM), Barat Swagat (7:00 PM), Dinner (8:00 PM).',
         'END:VEVENT',
         'END:VCALENDAR'
       ].join('\r\n');
@@ -2027,7 +1891,7 @@
       const url = URL.createObjectURL(blob);
       const a = document.createElement('a');
       a.href = url;
-      a.download = 'Kavya_Rohan_Wedding_2027.ics';
+      a.download = 'Dikshita_Piyush_Wedding_2027.ics';
       document.body.appendChild(a);
       a.click();
       document.body.removeChild(a);
@@ -2040,16 +1904,14 @@
       copyText(t.copyInviteText, t.toastInviteCopied);
     });
 
-    copyAddressBtn.addEventListener('click', () => {
+    copyModinagarBtn.addEventListener('click', () => {
       const t = TRANSLATIONS[currentLang];
-      copyText(t.venueAddr, t.toastAddrCopied);
+      copyText(t.venue1Addr, t.toastAddrCopied);
     });
 
-    document.querySelectorAll('.copy-mini').forEach((btn) => {
-      btn.addEventListener('click', () => {
-        const t = TRANSLATIONS[currentLang];
-        copyText(btn.dataset.copy, `${t.toastCopiedPrefix}${btn.dataset.copy}`);
-      });
+    copyRamnagarBtn.addEventListener('click', () => {
+      const t = TRANSLATIONS[currentLang];
+      copyText(t.venue2Addr, t.toastAddrCopied);
     });
 
     // Restore saved language if available
